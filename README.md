@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Say Huan
 
-<!--
-**TanSayHuan1999/TanSayHuan1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer based in Singapore, with 6 years of experience. I build and own production systems end to end — backend services, data, and the cloud infrastructure behind them. Currently I run the platform behind a consumer VPN service: API servers, VPN nodes, and releases on AWS.
 
-Here are some ideas to get you started:
+### What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Backend:** Go, C#/.NET Core, Node.js — REST APIs and gRPC/Protobuf services
+- **Data:** PostgreSQL, MySQL, Redis, Entity Framework Core
+- **Platform:** AWS (EC2, EKS), Docker, Kubernetes, CI/CD, monitoring & incident response
+- **AI-assisted engineering:** Claude Code & Codex daily; hands-on with MCP, RAG (with n8n), and OpenAI/Anthropic APIs in personal projects
+
+### Currently
+
+- Building **Atlas** — a personal project on .NET, PostgreSQL and EF Core
+- Exploring AI tooling and agent workflows for developers
+- Open to backend / full-stack / platform roles in Singapore, or remote roles based from Singapore
+
+### Get in touch
+
+- LinkedIn: https://www.linkedin.com/in/say-huan-675a521b7
+- Email: sayhuan99@gmail.com
