@@ -11,7 +11,7 @@ Senior Software Engineer based in Singapore, with 6 years of experience. I build
 
 ### Currently
 
-- Building **[pg-lens-mcp](https://github.com/TanSayHuan1999/pg-lens-mcp)** — a read-only PostgreSQL explainer MCP server in TypeScript: explains slow queries, suggests indexes, never writes
+- Building and running **Settle** — a payments ledger app (Go + PostgreSQL, double-entry ledger, idempotency keys, live reconciliation) — live on my own VPS, alongside **pg-lens-mcp** (AI tooling that explains slow Postgres queries) and **relayhook** (webhook delivery with retries and dead letters)
 - Building **Atlas** — a personal project on .NET, PostgreSQL and EF Core
 - Exploring AI tooling and agent workflows for developers
 - Open to backend / full-stack / platform roles in Singapore, or remote roles based from Singapore
