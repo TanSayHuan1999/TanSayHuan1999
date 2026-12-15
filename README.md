@@ -13,7 +13,7 @@ Senior Software Engineer based in Singapore, with 6 years of experience. I build
 
 - Building and running **Settle** — a payments ledger app (Go + PostgreSQL, double-entry ledger, idempotency keys, live reconciliation) — live on my own VPS, alongside **pg-lens-mcp** (AI tooling that explains slow Postgres queries) and **relayhook** (webhook delivery with retries and dead letters)
 - Building **Slotwise** — a multi-tenant appointment booking platform (ASP.NET Core, EF Core, PostgreSQL) where a database exclusion constraint makes double-booking impossible
-- Exploring AI tooling and agent workflows for developers
+- Building AI infrastructure for developers: **modelgate** — a self-hosted, OpenAI-compatible LLM gateway (Go + PostgreSQL) with provider fallback, per-key rate limits and budgets, and a request/cost ledger; **doclens** — RAG answers with citations over your own documents; and **buildscope** — deterministic CI failure classification
 - Open to backend / full-stack / platform roles in Singapore, or remote roles based from Singapore
 
 ### Get in touch
