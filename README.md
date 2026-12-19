@@ -9,12 +9,12 @@ Software engineer in Singapore, 6 years in. By day I work on backend and platfor
 
 ## Projects — all live
 
-1. **settle** — a mini payment platform on a double-entry ledger; every payment is a balanced debit/credit pair, verified by recomputation. Go + PostgreSQL. [Live](https://settle.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/settle)
-2. **slotwise** — multi-tenant appointment booking where double-booking is impossible at the database layer (exclusion constraint; a 10-way race test admits exactly one). .NET + PostgreSQL. [Live](https://slotwise.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/slotwise)
-3. **pg-lens-mcp** — a read-only MCP server that lets an AI agent inspect and explain PostgreSQL queries safely. TypeScript, published on npm. [npm](https://www.npmjs.com/package/@sayhuan99/pg-lens-mcp) · [Repo](https://github.com/TanSayHuan1999/pg-lens-mcp)
-4. **relayhook** — webhook delivery with retries, exponential backoff, HMAC signing and a dead-letter queue. Go + PostgreSQL. [Live](https://relayhook.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/relayhook)
-5. **modelgate** — a self-hosted, OpenAI-compatible LLM gateway: named routes, provider fallback, per-key rate limits and budgets, a full request/cost ledger. Go + PostgreSQL. [Live](https://modelgate.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/modelgate)
-6. **breakwater** — a session broker that survives a VPN reconnect storm: the naive version admitted 779 clients into a 300-slot node, the hardened one exactly 300, measured. Go + PostgreSQL. [Live](https://breakwater.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/breakwater)
+1. **settle** — Money apps must never lose track of a cent or count it twice — one bug and the books don't add up. Go + PostgreSQL. [Live](https://settle.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/settle)
+2. **slotwise** — Two customers try to book the same appointment slot at the same second — most systems let both through. .NET + PostgreSQL. [Live](https://slotwise.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/slotwise)
+3. **pg-lens-mcp** — Databases slow down and nobody knows which question (query) is the slow one; letting an AI inspect your database sounds risky. TypeScript, published on npm. [npm](https://www.npmjs.com/package/@sayhuan99/pg-lens-mcp) · [Repo](https://github.com/TanSayHuan1999/pg-lens-mcp)
+4. **relayhook** — When one system must tell another "something happened" (an order, a signup), that message often just gets lost if the other side is busy or down. Go + PostgreSQL. [Live](https://relayhook.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/relayhook)
+5. **modelgate** — Every AI app talks to AI models differently, costs run away, and when a provider fails the app fails with it. Go + PostgreSQL. [Live](https://modelgate.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/modelgate)
+6. **breakwater** — A popular VPN node drops, and thousands of people reconnect at the same instant — the rush itself knocks the server over. Go + PostgreSQL. [Live](https://breakwater.eveningstack.com) · [Repo](https://github.com/TanSayHuan1999/breakwater)
 
 ## Contact
 
